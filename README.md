@@ -18,7 +18,7 @@ python background_listening.py
 
 ## License
 
-GPL-3.0 - see [LICENSE](LICENSE). Licensed to match [`pysentation`](https://github.com/mimseyedi/pysentation) (GPL-3.0), whose guide deck `train_journey.py` reproduces; that deck remains the work of the pysentation authors.
+AGPL-3.0 for this repository's own code - see [LICENSE](LICENSE). The guide deck `train_journey.py` reproduces [`pysentation`](https://github.com/mimseyedi/pysentation), which is GPL-3.0; that deck stays under its authors' licence and copyright.
 
 ## Authorship
 
