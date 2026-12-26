@@ -12,4 +12,3 @@ was fetched once on 21 December 2026.
 
 ## Own pages and artifacts
 
-- 15 November 2026: <https://github.com/irvan-putra/crispy-succotash> - The old crispy-succotash repo, now tayang. Not used in this repo.
