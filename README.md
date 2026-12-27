@@ -20,6 +20,8 @@ python background_listening.py
 
 AGPL-3.0 for this repository's own code - see [LICENSE](LICENSE). The guide deck `train_journey.py` reproduces [`pysentation`](https://github.com/mimseyedi/pysentation), which is GPL-3.0; that deck stays under its authors' licence and copyright.
 
+The work on this repository is tracked in its [issues](https://github.com/irvan-putra/tayang/issues).
+
 ## Authorship
 
 The code and documentation in this repository are AI-written. Irvan confirmed their AI-generated origin on 24 November 2026. This is an authorship disclosure, not a claim that he reviewed every file.
