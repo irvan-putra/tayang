@@ -26,6 +26,13 @@ The work on this repository is tracked in its [issues](https://github.com/irvan-
 
 The code and documentation in this repository are AI-written. Irvan confirmed their AI-generated origin on 24 November 2026. This is an authorship disclosure, not a claim that he reviewed every file.
 
+## Roadmap
+
+Open work, grouped by area. Each line is one issue and the issue holds the detail.
+
+- [Mutation testing: mutmut, the gate and the first measurement](https://github.com/irvan-putra/tayang/issues/1)
+
+
 ---
 
 Built with AI assistance (Instinct, Windsurf and others). Not everything has been reviewed by Irvan.
