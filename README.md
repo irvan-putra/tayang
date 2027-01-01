@@ -30,7 +30,6 @@ The code and documentation in this repository are AI-written. Irvan confirmed th
 
 Open work, grouped by area. Each line is one issue and the issue holds the detail.
 
-- [Mutation testing: mutmut, the gate and the first measurement](https://github.com/irvan-putra/tayang/issues/1)
 
 
 ---
